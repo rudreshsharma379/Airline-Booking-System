@@ -1,0 +1,11 @@
+package com.airline.booking.dto;
+
+public enum FlightSortOption {
+    PRICE_LOW_TO_HIGH,
+    PRICE_HIGH_TO_LOW,
+    DURATION_SHORTEST,
+    DEPARTURE_TIME_EARLIEST,
+    DEPARTURE_TIME_LATEST,
+    ARRIVAL_TIME_EARLIEST,
+    ARRIVAL_TIME_LATEST
+}
